@@ -28,5 +28,7 @@
     "prettier": "^3.3.2",
     "typescript": "^5.5.2",
     "express-session": "^1.19.0"
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8"
   }
 }
